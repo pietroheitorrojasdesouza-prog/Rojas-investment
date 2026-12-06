@@ -1,0 +1,82 @@
+{
+  "atualizadoEm": "2026-12-06T22:30:45.338Z",
+  "cotacoesEm": "2026-12-06T22:30:49.043Z",
+  "ibov": {
+    "preco": 170284.48,
+    "variacao": -0.25
+  },
+  "acoes": [
+    {
+      "symbol": "PETR4",
+      "preco": 41.78,
+      "variacao": 0.94
+    },
+    {
+      "symbol": "VALE3",
+      "preco": 58.4,
+      "variacao": 1.13
+    },
+    {
+      "symbol": "ITUB4",
+      "preco": 40.81,
+      "variacao": 0.39
+    },
+    {
+      "symbol": "BBDC4",
+      "preco": 14.34,
+      "variacao": -1.44
+    },
+    {
+      "symbol": "BBAS3",
+      "preco": 15.33,
+      "variacao": -1.92
+    },
+    {
+      "symbol": "WEGE3",
+      "preco": 49.59,
+      "variacao": 1.31
+    },
+    {
+      "symbol": "MGLU3",
+      "preco": 9.92,
+      "variacao": 0
+    },
+    {
+      "symbol": "ABEV3",
+      "preco": 16.24,
+      "variacao": 1.69
+    }
+  ],
+  "desempenho": {
+    "BOVA11": {
+      "preco": 167.55,
+      "var12m": 6.044303797468364
+    },
+    "IVVB11": {
+      "preco": 469.7,
+      "var12m": 10.726072607260729
+    },
+    "HGLG11": {
+      "preco": 142.8,
+      "var12m": -9.362107267534114
+    },
+    "KNRI11": {
+      "preco": 148.51,
+      "var12m": -3.439531859557876
+    },
+    "PETR4": {
+      "preco": 41.78,
+      "var12m": 35.56132381570409
+    },
+    "VALE3": {
+      "preco": 58.4,
+      "var12m": -18.843802112284603
+    },
+    "ITUB4": {
+      "preco": 40.81,
+      "var12m": 4.027529951567699
+    }
+  },
+  "desempenhoEm": "2026-12-06T22:30:51.934Z",
+  "noticias": {}
+}
