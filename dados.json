@@ -1,82 +1,82 @@
 {
-  "atualizadoEm": "2026-12-07T15:00:04.345Z",
-  "cotacoesEm": "2026-12-07T15:00:10.298Z",
+  "atualizadoEm": "2026-12-07T19:34:10.275Z",
+  "cotacoesEm": "2026-12-07T19:34:13.645Z",
   "ibov": {
-    "preco": 171574.02,
-    "variacao": 0.76
+    "preco": 169683.75,
+    "variacao": -0.35
   },
   "acoes": [
     {
       "symbol": "PETR4",
-      "preco": 42.21,
-      "variacao": 1.03
+      "preco": 42.54,
+      "variacao": 1.82
     },
     {
       "symbol": "VALE3",
-      "preco": 57.92,
-      "variacao": -0.82
+      "preco": 58.14,
+      "variacao": -0.45
     },
     {
       "symbol": "ITUB4",
-      "preco": 40.64,
-      "variacao": -0.42
+      "preco": 39.97,
+      "variacao": -2.06
     },
     {
       "symbol": "BBDC4",
-      "preco": 14.34,
-      "variacao": 0
+      "preco": 13.98,
+      "variacao": -2.51
     },
     {
       "symbol": "BBAS3",
-      "preco": 15.49,
-      "variacao": 1.04
+      "preco": 15.22,
+      "variacao": -0.72
     },
     {
       "symbol": "WEGE3",
-      "preco": 49.86,
-      "variacao": 0.54
+      "preco": 49.08,
+      "variacao": -1.03
     },
     {
       "symbol": "MGLU3",
-      "preco": 10.16,
-      "variacao": 2.42
+      "preco": 8.59,
+      "variacao": -13.41
     },
     {
       "symbol": "ABEV3",
-      "preco": 16.38,
-      "variacao": 0.86
+      "preco": 16.2,
+      "variacao": -0.25
     }
   ],
   "desempenho": {
     "BOVA11": {
-      "preco": 167.55,
-      "var12m": 6.044303797468364
+      "preco": 166.78,
+      "var12m": 5.556962025316459
     },
     "IVVB11": {
-      "preco": 469.7,
-      "var12m": 10.726072607260729
+      "preco": 464.37,
+      "var12m": 9.469589816124468
     },
     "HGLG11": {
-      "preco": 142.8,
-      "var12m": -9.362107267534114
+      "preco": 141.75,
+      "var12m": -10.028562361155192
     },
     "KNRI11": {
-      "preco": 148.51,
-      "var12m": -3.439531859557876
+      "preco": 150.04,
+      "var12m": -2.444733420026024
     },
     "PETR4": {
-      "preco": 41.78,
-      "var12m": 35.56132381570409
+      "preco": 42.54,
+      "var12m": 38.02725502920181
     },
     "VALE3": {
-      "preco": 58.4,
-      "var12m": -18.843802112284603
+      "preco": 58.21,
+      "var12m": -19.107837687604214
     },
     "ITUB4": {
-      "preco": 40.81,
-      "var12m": 4.027529951567699
+      "preco": 40.13,
+      "var12m": 2.29416263063984
     }
   },
-  "desempenhoEm": "2026-12-06T22:30:51.934Z",
+  "desempenhoEm": "2026-12-07T19:34:16.389Z",
   "noticias": {}
 }
