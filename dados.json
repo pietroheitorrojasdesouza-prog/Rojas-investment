@@ -1,50 +1,50 @@
 {
-  "atualizadoEm": "2026-12-22T15:13:18.719Z",
-  "cotacoesEm": "2026-12-22T15:13:22.400Z",
+  "atualizadoEm": "2026-12-22T20:57:13.506Z",
+  "cotacoesEm": "2026-12-22T20:57:17.749Z",
   "ibov": {
-    "preco": 165338.77,
-    "variacao": -1.22
+    "preco": 165984.9,
+    "variacao": -0.84
   },
   "acoes": [
     {
       "symbol": "PETR4",
-      "preco": 40.67,
-      "variacao": -2.17
+      "preco": 40.66,
+      "variacao": -2.19
     },
     {
       "symbol": "VALE3",
-      "preco": 54.55,
-      "variacao": -2.15
+      "preco": 54.91,
+      "variacao": -1.51
     },
     {
       "symbol": "ITUB4",
-      "preco": 38.66,
-      "variacao": -1.3
+      "preco": 38.82,
+      "variacao": -0.89
     },
     {
       "symbol": "BBDC4",
-      "preco": 13.99,
-      "variacao": -1.48
+      "preco": 14.08,
+      "variacao": -0.85
     },
     {
       "symbol": "BBAS3",
-      "preco": 14.54,
-      "variacao": -2.61
+      "preco": 14.55,
+      "variacao": -2.55
     },
     {
       "symbol": "WEGE3",
-      "preco": 46.54,
-      "variacao": -2.31
+      "preco": 46.96,
+      "variacao": -1.43
     },
     {
       "symbol": "MGLU3",
-      "preco": 8.48,
-      "variacao": -3.96
+      "preco": 8.75,
+      "variacao": -0.91
     },
     {
       "symbol": "ABEV3",
-      "preco": 14.91,
-      "variacao": -0.86
+      "preco": 14.96,
+      "variacao": -0.53
     }
   ],
   "desempenho": {
